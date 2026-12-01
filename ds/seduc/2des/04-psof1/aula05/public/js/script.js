@@ -124,7 +124,7 @@ formProduto.addEventListener('submit', async (evento) => {
 
     // Se existe ID, a operacao sera PUT; caso contrario, sera POST.
     const estaEditando = produtoId.value !== '';
-    const url = estaEditando ? `http://localhost:3000/api/produtos/${produtoId.value}` : 'http://localhost:3000/api/produtos';
+    const url = estaEditando ? `${API_URL}/${produtoId.value}` : API_URL;
     const metodo = estaEditando ? 'PUT' : 'POST';
 
     try {
@@ -152,7 +152,7 @@ async function excluirProduto(id) {
     if (!confirmou) return; // Interrompe se o usuario cancelar.
 
     try {
-        const resposta = await fetch(`http://localhost:3000/api/produtos/${id}`, {
+        const resposta = await fetch(`${API_URL}/${id}`, {
             method: 'DELETE' // Define o metodo HTTP DELETE.
         });
 
