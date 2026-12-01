@@ -83,7 +83,7 @@ No XAMPP, o usuario normalmente e `root` e a senha fica vazia por padrao. Se voc
 4. Execute:
 
 ```bash
-npm install
+npm install express cors mysql2 dotenv nodemon
 ```
 
 Esse comando instala Express, mysql2, dotenv e cors, alem do nodemon para desenvolvimento.
