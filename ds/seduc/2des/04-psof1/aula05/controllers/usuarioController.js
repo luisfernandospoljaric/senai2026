@@ -20,7 +20,7 @@ const login = async (req, res) => {
         //     res.json(usuario[0]).status(200).end();
         // }
 
-        (usuario.length() == 0) 
+        (usuario.length === 0) 
         ? res.json({"info": "E-mail ou Senha Incorretos"}).status(404).end()
         : res.json(usuario[0]).status(200).end()
     }catch (err) {

@@ -30,7 +30,7 @@ const login = async ({email, senha}) => {
     //         return [];
     //     }
     // }
-    if(linha.length() == 0 || cripto.verificarSenha(senha, linha[0].senha) == false) {
+    if(linha.length === 0 || cripto.verificarSenha(senha, linha[0].senha) == false) {
         return [];
     }else {
         delete linha[0].senha;

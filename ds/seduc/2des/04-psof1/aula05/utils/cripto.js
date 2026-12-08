@@ -6,10 +6,12 @@ const gerarHash = (senha) => {
     return `${salt}:${hash}`;
 };
 
+//Verifica se a senha digitada corresponde a senha salva
 const verificarSenha = (senha, senhaSalva) => {
     const [salt, hash] = senhaSalva.split(":");
-    const novaHash = crypto.scryptSync(senha, salt, 64).toString("hex");
-    return crypto.timingSafeEqual(novaHash, Buffer.from(hash, "hex"));
+    const hashSalvo = Buffer.from(hash, "hex")
+    const novaHash = crypto.scryptSync(senha, salt, 64);
+    return crypto.timingSafeEqual(novaHash, hashSalvo);
 };
 
 module.exports = {
