@@ -205,3 +205,12 @@ Atualize o navegador. Se alterou arquivos do Back-end, reinicie `npm start` ou u
 ---
 
 **Observacao didatica:** este projeto e uma base para estudos locais. Antes de publicar na internet, implemente autenticacao, autorizacao, validacoes adicionais, protecao de seguranca, controle de acesso e configuracoes adequadas de producao.
+
+---
+## Entrega:
+
+https://forms.cloud.microsoft/r/g1Vn2Gykqc
+
+** No README: **
+- print das requisições do Login
+- Print da tela de login
